@@ -1,0 +1,8313 @@
+{
+  "id": 30,
+  "title": "OPT OnDemand",
+  "variants": [
+    {
+      "id": 18067,
+      "title": "Asphalt / XS",
+      "options": {
+        "color": "Asphalt",
+        "size": "XS"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 3213,
+          "height": 3672
+        },
+        {
+          "position": "back",
+          "width": 3213,
+          "height": 3672
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 18068,
+      "title": "Asphalt / S",
+      "options": {
+        "color": "Asphalt",
+        "size": "S"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 3461,
+          "height": 3955
+        },
+        {
+          "position": "back",
+          "width": 3461,
+          "height": 3955
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 18069,
+      "title": "Asphalt / M",
+      "options": {
+        "color": "Asphalt",
+        "size": "M"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 3839,
+          "height": 4387
+        },
+        {
+          "position": "back",
+          "width": 3839,
+          "height": 4387
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 18070,
+      "title": "Asphalt / L",
+      "options": {
+        "color": "Asphalt",
+        "size": "L"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "back",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 18071,
+      "title": "Asphalt / XL",
+      "options": {
+        "color": "Asphalt",
+        "size": "XL"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "back",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 18072,
+      "title": "Asphalt / 2XL",
+      "options": {
+        "color": "Asphalt",
+        "size": "2XL"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "back",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 18073,
+      "title": "Asphalt / 3XL",
+      "options": {
+        "color": "Asphalt",
+        "size": "3XL"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "back",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 18076,
+      "title": "Athletic Heather / S",
+      "options": {
+        "color": "Athletic Heather",
+        "size": "S"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 3461,
+          "height": 3955
+        },
+        {
+          "position": "back",
+          "width": 3461,
+          "height": 3955
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 18077,
+      "title": "Athletic Heather / M",
+      "options": {
+        "color": "Athletic Heather",
+        "size": "M"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 3839,
+          "height": 4387
+        },
+        {
+          "position": "back",
+          "width": 3839,
+          "height": 4387
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 18078,
+      "title": "Athletic Heather / L",
+      "options": {
+        "color": "Athletic Heather",
+        "size": "L"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "back",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 18079,
+      "title": "Athletic Heather / XL",
+      "options": {
+        "color": "Athletic Heather",
+        "size": "XL"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "back",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 18080,
+      "title": "Athletic Heather / 2XL",
+      "options": {
+        "color": "Athletic Heather",
+        "size": "2XL"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "back",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 18081,
+      "title": "Athletic Heather / 3XL",
+      "options": {
+        "color": "Athletic Heather",
+        "size": "3XL"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "back",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 18084,
+      "title": "Baby Blue / S",
+      "options": {
+        "color": "Baby Blue",
+        "size": "S"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 3461,
+          "height": 3955
+        },
+        {
+          "position": "back",
+          "width": 3461,
+          "height": 3955
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 18085,
+      "title": "Baby Blue / M",
+      "options": {
+        "color": "Baby Blue",
+        "size": "M"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 3839,
+          "height": 4387
+        },
+        {
+          "position": "back",
+          "width": 3839,
+          "height": 4387
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 18086,
+      "title": "Baby Blue / L",
+      "options": {
+        "color": "Baby Blue",
+        "size": "L"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "back",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 18087,
+      "title": "Baby Blue / XL",
+      "options": {
+        "color": "Baby Blue",
+        "size": "XL"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "back",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 18088,
+      "title": "Baby Blue / 2XL",
+      "options": {
+        "color": "Baby Blue",
+        "size": "2XL"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "back",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 18089,
+      "title": "Baby Blue / 3XL",
+      "options": {
+        "color": "Baby Blue",
+        "size": "3XL"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "back",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 18099,
+      "title": "Black / XS",
+      "options": {
+        "color": "Black",
+        "size": "XS"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 3213,
+          "height": 3672
+        },
+        {
+          "position": "back",
+          "width": 3213,
+          "height": 3672
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 18100,
+      "title": "Black / S",
+      "options": {
+        "color": "Black",
+        "size": "S"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 3461,
+          "height": 3955
+        },
+        {
+          "position": "back",
+          "width": 3461,
+          "height": 3955
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 18101,
+      "title": "Black / M",
+      "options": {
+        "color": "Black",
+        "size": "M"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 3839,
+          "height": 4387
+        },
+        {
+          "position": "back",
+          "width": 3839,
+          "height": 4387
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 18102,
+      "title": "Black / L",
+      "options": {
+        "color": "Black",
+        "size": "L"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "back",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 18103,
+      "title": "Black / XL",
+      "options": {
+        "color": "Black",
+        "size": "XL"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "back",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 18104,
+      "title": "Black / 2XL",
+      "options": {
+        "color": "Black",
+        "size": "2XL"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "back",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 18105,
+      "title": "Black / 3XL",
+      "options": {
+        "color": "Black",
+        "size": "3XL"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "back",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 18131,
+      "title": "Coral / XS",
+      "options": {
+        "color": "Coral",
+        "size": "XS"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 3213,
+          "height": 3672
+        },
+        {
+          "position": "back",
+          "width": 3213,
+          "height": 3672
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 18132,
+      "title": "Coral / S",
+      "options": {
+        "color": "Coral",
+        "size": "S"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 3461,
+          "height": 3955
+        },
+        {
+          "position": "back",
+          "width": 3461,
+          "height": 3955
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 18133,
+      "title": "Coral / M",
+      "options": {
+        "color": "Coral",
+        "size": "M"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 3839,
+          "height": 4387
+        },
+        {
+          "position": "back",
+          "width": 3839,
+          "height": 4387
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 18134,
+      "title": "Coral / L",
+      "options": {
+        "color": "Coral",
+        "size": "L"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "back",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 18135,
+      "title": "Coral / XL",
+      "options": {
+        "color": "Coral",
+        "size": "XL"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "back",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 18136,
+      "title": "Coral / 2XL",
+      "options": {
+        "color": "Coral",
+        "size": "2XL"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "back",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 18140,
+      "title": "Dark Grey / S",
+      "options": {
+        "color": "Dark Grey",
+        "size": "S"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 3461,
+          "height": 3955
+        },
+        {
+          "position": "back",
+          "width": 3461,
+          "height": 3955
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 18141,
+      "title": "Dark Grey / M",
+      "options": {
+        "color": "Dark Grey",
+        "size": "M"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 3839,
+          "height": 4387
+        },
+        {
+          "position": "back",
+          "width": 3839,
+          "height": 4387
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 18142,
+      "title": "Dark Grey / L",
+      "options": {
+        "color": "Dark Grey",
+        "size": "L"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "back",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 18143,
+      "title": "Dark Grey / XL",
+      "options": {
+        "color": "Dark Grey",
+        "size": "XL"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "back",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 18144,
+      "title": "Dark Grey / 2XL",
+      "options": {
+        "color": "Dark Grey",
+        "size": "2XL"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "back",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 18148,
+      "title": "Dark Grey Heather / S",
+      "options": {
+        "color": "Dark Grey Heather",
+        "size": "S"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 3461,
+          "height": 3955
+        },
+        {
+          "position": "back",
+          "width": 3461,
+          "height": 3955
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 18149,
+      "title": "Dark Grey Heather / M",
+      "options": {
+        "color": "Dark Grey Heather",
+        "size": "M"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 3839,
+          "height": 4387
+        },
+        {
+          "position": "back",
+          "width": 3839,
+          "height": 4387
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 18150,
+      "title": "Dark Grey Heather / L",
+      "options": {
+        "color": "Dark Grey Heather",
+        "size": "L"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "back",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 18151,
+      "title": "Dark Grey Heather / XL",
+      "options": {
+        "color": "Dark Grey Heather",
+        "size": "XL"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "back",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 18152,
+      "title": "Dark Grey Heather / 2XL",
+      "options": {
+        "color": "Dark Grey Heather",
+        "size": "2XL"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "back",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 18153,
+      "title": "Dark Grey Heather / 3XL",
+      "options": {
+        "color": "Dark Grey Heather",
+        "size": "3XL"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "back",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 18163,
+      "title": "Deep Teal / XS",
+      "options": {
+        "color": "Deep Teal",
+        "size": "XS"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 3213,
+          "height": 3672
+        },
+        {
+          "position": "back",
+          "width": 3213,
+          "height": 3672
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 18164,
+      "title": "Deep Teal / S",
+      "options": {
+        "color": "Deep Teal",
+        "size": "S"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 3461,
+          "height": 3955
+        },
+        {
+          "position": "back",
+          "width": 3461,
+          "height": 3955
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 18165,
+      "title": "Deep Teal / M",
+      "options": {
+        "color": "Deep Teal",
+        "size": "M"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 3839,
+          "height": 4387
+        },
+        {
+          "position": "back",
+          "width": 3839,
+          "height": 4387
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 18167,
+      "title": "Deep Teal / XL",
+      "options": {
+        "color": "Deep Teal",
+        "size": "XL"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "back",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 18168,
+      "title": "Deep Teal / 2XL",
+      "options": {
+        "color": "Deep Teal",
+        "size": "2XL"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "back",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 18180,
+      "title": "Forest / S",
+      "options": {
+        "color": "Forest",
+        "size": "S"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 3461,
+          "height": 3955
+        },
+        {
+          "position": "back",
+          "width": 3461,
+          "height": 3955
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 18181,
+      "title": "Forest / M",
+      "options": {
+        "color": "Forest",
+        "size": "M"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 3839,
+          "height": 4387
+        },
+        {
+          "position": "back",
+          "width": 3839,
+          "height": 4387
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 18182,
+      "title": "Forest / L",
+      "options": {
+        "color": "Forest",
+        "size": "L"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "back",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 18183,
+      "title": "Forest / XL",
+      "options": {
+        "color": "Forest",
+        "size": "XL"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "back",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 18184,
+      "title": "Forest / 2XL",
+      "options": {
+        "color": "Forest",
+        "size": "2XL"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "back",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 18187,
+      "title": "Gold / XS",
+      "options": {
+        "color": "Gold",
+        "size": "XS"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 3213,
+          "height": 3672
+        },
+        {
+          "position": "back",
+          "width": 3213,
+          "height": 3672
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 18188,
+      "title": "Gold / S",
+      "options": {
+        "color": "Gold",
+        "size": "S"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 3461,
+          "height": 3955
+        },
+        {
+          "position": "back",
+          "width": 3461,
+          "height": 3955
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 18189,
+      "title": "Gold / M",
+      "options": {
+        "color": "Gold",
+        "size": "M"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 3839,
+          "height": 4387
+        },
+        {
+          "position": "back",
+          "width": 3839,
+          "height": 4387
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 18190,
+      "title": "Gold / L",
+      "options": {
+        "color": "Gold",
+        "size": "L"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "back",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 18191,
+      "title": "Gold / XL",
+      "options": {
+        "color": "Gold",
+        "size": "XL"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "back",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 18192,
+      "title": "Gold / 2XL",
+      "options": {
+        "color": "Gold",
+        "size": "2XL"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "back",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 18193,
+      "title": "Gold / 3XL",
+      "options": {
+        "color": "Gold",
+        "size": "3XL"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "back",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 18243,
+      "title": "Heather Kelly / XS",
+      "options": {
+        "color": "Heather Kelly",
+        "size": "XS"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 3213,
+          "height": 3672
+        },
+        {
+          "position": "back",
+          "width": 3213,
+          "height": 3672
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 18244,
+      "title": "Heather Kelly / S",
+      "options": {
+        "color": "Heather Kelly",
+        "size": "S"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 3461,
+          "height": 3955
+        },
+        {
+          "position": "back",
+          "width": 3461,
+          "height": 3955
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 18245,
+      "title": "Heather Kelly / M",
+      "options": {
+        "color": "Heather Kelly",
+        "size": "M"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 3839,
+          "height": 4387
+        },
+        {
+          "position": "back",
+          "width": 3839,
+          "height": 4387
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 18246,
+      "title": "Heather Kelly / L",
+      "options": {
+        "color": "Heather Kelly",
+        "size": "L"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "back",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 18248,
+      "title": "Heather Kelly / 2XL",
+      "options": {
+        "color": "Heather Kelly",
+        "size": "2XL"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "back",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 18267,
+      "title": "Heather Navy / XS",
+      "options": {
+        "color": "Heather Navy",
+        "size": "XS"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 3213,
+          "height": 3672
+        },
+        {
+          "position": "back",
+          "width": 3213,
+          "height": 3672
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 18268,
+      "title": "Heather Navy / S",
+      "options": {
+        "color": "Heather Navy",
+        "size": "S"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 3461,
+          "height": 3955
+        },
+        {
+          "position": "back",
+          "width": 3461,
+          "height": 3955
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 18269,
+      "title": "Heather Navy / M",
+      "options": {
+        "color": "Heather Navy",
+        "size": "M"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 3839,
+          "height": 4387
+        },
+        {
+          "position": "back",
+          "width": 3839,
+          "height": 4387
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 18270,
+      "title": "Heather Navy / L",
+      "options": {
+        "color": "Heather Navy",
+        "size": "L"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "back",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 18271,
+      "title": "Heather Navy / XL",
+      "options": {
+        "color": "Heather Navy",
+        "size": "XL"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "back",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 18272,
+      "title": "Heather Navy / 2XL",
+      "options": {
+        "color": "Heather Navy",
+        "size": "2XL"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "back",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 18339,
+      "title": "Kelly / XS",
+      "options": {
+        "color": "Kelly",
+        "size": "XS"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 3213,
+          "height": 3672
+        },
+        {
+          "position": "back",
+          "width": 3213,
+          "height": 3672
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 18340,
+      "title": "Kelly / S",
+      "options": {
+        "color": "Kelly",
+        "size": "S"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 3461,
+          "height": 3955
+        },
+        {
+          "position": "back",
+          "width": 3461,
+          "height": 3955
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 18341,
+      "title": "Kelly / M",
+      "options": {
+        "color": "Kelly",
+        "size": "M"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 3839,
+          "height": 4387
+        },
+        {
+          "position": "back",
+          "width": 3839,
+          "height": 4387
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 18342,
+      "title": "Kelly / L",
+      "options": {
+        "color": "Kelly",
+        "size": "L"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "back",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 18343,
+      "title": "Kelly / XL",
+      "options": {
+        "color": "Kelly",
+        "size": "XL"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "back",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 18344,
+      "title": "Kelly / 2XL",
+      "options": {
+        "color": "Kelly",
+        "size": "2XL"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "back",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 18364,
+      "title": "Maize Yellow / S",
+      "options": {
+        "color": "Maize Yellow",
+        "size": "S"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 3461,
+          "height": 3955
+        },
+        {
+          "position": "back",
+          "width": 3461,
+          "height": 3955
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 18374,
+      "title": "Maroon / L",
+      "options": {
+        "color": "Maroon",
+        "size": "L"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "back",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 18377,
+      "title": "Maroon / 3XL",
+      "options": {
+        "color": "Maroon",
+        "size": "3XL"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "back",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 18387,
+      "title": "Natural / XS",
+      "options": {
+        "color": "Natural",
+        "size": "XS"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 3213,
+          "height": 3672
+        },
+        {
+          "position": "back",
+          "width": 3213,
+          "height": 3672
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 18388,
+      "title": "Natural / S",
+      "options": {
+        "color": "Natural",
+        "size": "S"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 3461,
+          "height": 3955
+        },
+        {
+          "position": "back",
+          "width": 3461,
+          "height": 3955
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 18389,
+      "title": "Natural / M",
+      "options": {
+        "color": "Natural",
+        "size": "M"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 3839,
+          "height": 4387
+        },
+        {
+          "position": "back",
+          "width": 3839,
+          "height": 4387
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 18390,
+      "title": "Natural / L",
+      "options": {
+        "color": "Natural",
+        "size": "L"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "back",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 18391,
+      "title": "Natural / XL",
+      "options": {
+        "color": "Natural",
+        "size": "XL"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "back",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 18392,
+      "title": "Natural / 2XL",
+      "options": {
+        "color": "Natural",
+        "size": "2XL"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "back",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 18396,
+      "title": "Navy / S",
+      "options": {
+        "color": "Navy",
+        "size": "S"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 3461,
+          "height": 3955
+        },
+        {
+          "position": "back",
+          "width": 3461,
+          "height": 3955
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 18397,
+      "title": "Navy / M",
+      "options": {
+        "color": "Navy",
+        "size": "M"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 3839,
+          "height": 4387
+        },
+        {
+          "position": "back",
+          "width": 3839,
+          "height": 4387
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 18398,
+      "title": "Navy / L",
+      "options": {
+        "color": "Navy",
+        "size": "L"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "back",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 18399,
+      "title": "Navy / XL",
+      "options": {
+        "color": "Navy",
+        "size": "XL"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "back",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 18400,
+      "title": "Navy / 2XL",
+      "options": {
+        "color": "Navy",
+        "size": "2XL"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "back",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 18420,
+      "title": "Orange / S",
+      "options": {
+        "color": "Orange",
+        "size": "S"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 3461,
+          "height": 3955
+        },
+        {
+          "position": "back",
+          "width": 3461,
+          "height": 3955
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 18421,
+      "title": "Orange / M",
+      "options": {
+        "color": "Orange",
+        "size": "M"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 3839,
+          "height": 4387
+        },
+        {
+          "position": "back",
+          "width": 3839,
+          "height": 4387
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 18422,
+      "title": "Orange / L",
+      "options": {
+        "color": "Orange",
+        "size": "L"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "back",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 18423,
+      "title": "Orange / XL",
+      "options": {
+        "color": "Orange",
+        "size": "XL"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "back",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 18424,
+      "title": "Orange / 2XL",
+      "options": {
+        "color": "Orange",
+        "size": "2XL"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "back",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 18435,
+      "title": "Pink / XS",
+      "options": {
+        "color": "Pink",
+        "size": "XS"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 3213,
+          "height": 3672
+        },
+        {
+          "position": "back",
+          "width": 3213,
+          "height": 3672
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 18436,
+      "title": "Pink / S",
+      "options": {
+        "color": "Pink",
+        "size": "S"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 3461,
+          "height": 3955
+        },
+        {
+          "position": "back",
+          "width": 3461,
+          "height": 3955
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 18437,
+      "title": "Pink / M",
+      "options": {
+        "color": "Pink",
+        "size": "M"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 3839,
+          "height": 4387
+        },
+        {
+          "position": "back",
+          "width": 3839,
+          "height": 4387
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 18438,
+      "title": "Pink / L",
+      "options": {
+        "color": "Pink",
+        "size": "L"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "back",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 18439,
+      "title": "Pink / XL",
+      "options": {
+        "color": "Pink",
+        "size": "XL"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "back",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 18440,
+      "title": "Pink / 2XL",
+      "options": {
+        "color": "Pink",
+        "size": "2XL"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "back",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 18443,
+      "title": "Red / XS",
+      "options": {
+        "color": "Red",
+        "size": "XS"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 3213,
+          "height": 3672
+        },
+        {
+          "position": "back",
+          "width": 3213,
+          "height": 3672
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 18444,
+      "title": "Red / S",
+      "options": {
+        "color": "Red",
+        "size": "S"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 3461,
+          "height": 3955
+        },
+        {
+          "position": "back",
+          "width": 3461,
+          "height": 3955
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 18445,
+      "title": "Red / M",
+      "options": {
+        "color": "Red",
+        "size": "M"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 3839,
+          "height": 4387
+        },
+        {
+          "position": "back",
+          "width": 3839,
+          "height": 4387
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 18446,
+      "title": "Red / L",
+      "options": {
+        "color": "Red",
+        "size": "L"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "back",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 18447,
+      "title": "Red / XL",
+      "options": {
+        "color": "Red",
+        "size": "XL"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "back",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 18448,
+      "title": "Red / 2XL",
+      "options": {
+        "color": "Red",
+        "size": "2XL"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "back",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 18449,
+      "title": "Red / 3XL",
+      "options": {
+        "color": "Red",
+        "size": "3XL"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "back",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 18455,
+      "title": "Silver / XL",
+      "options": {
+        "color": "Silver",
+        "size": "XL"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "back",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 18456,
+      "title": "Silver / 2XL",
+      "options": {
+        "color": "Silver",
+        "size": "2XL"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "back",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 18465,
+      "title": "Soft Cream / 3XL",
+      "options": {
+        "color": "Soft Cream",
+        "size": "3XL"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "back",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 18467,
+      "title": "Soft Pink / XS",
+      "options": {
+        "color": "Soft Pink",
+        "size": "XS"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 3213,
+          "height": 3672
+        },
+        {
+          "position": "back",
+          "width": 3213,
+          "height": 3672
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 18468,
+      "title": "Soft Pink / S",
+      "options": {
+        "color": "Soft Pink",
+        "size": "S"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 3461,
+          "height": 3955
+        },
+        {
+          "position": "back",
+          "width": 3461,
+          "height": 3955
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 18469,
+      "title": "Soft Pink / M",
+      "options": {
+        "color": "Soft Pink",
+        "size": "M"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 3839,
+          "height": 4387
+        },
+        {
+          "position": "back",
+          "width": 3839,
+          "height": 4387
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 18470,
+      "title": "Soft Pink / L",
+      "options": {
+        "color": "Soft Pink",
+        "size": "L"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "back",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 18471,
+      "title": "Soft Pink / XL",
+      "options": {
+        "color": "Soft Pink",
+        "size": "XL"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "back",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 18472,
+      "title": "Soft Pink / 2XL",
+      "options": {
+        "color": "Soft Pink",
+        "size": "2XL"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "back",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 18499,
+      "title": "Teal / XS",
+      "options": {
+        "color": "Teal",
+        "size": "XS"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 3213,
+          "height": 3672
+        },
+        {
+          "position": "back",
+          "width": 3213,
+          "height": 3672
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 18500,
+      "title": "Teal / S",
+      "options": {
+        "color": "Teal",
+        "size": "S"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 3461,
+          "height": 3955
+        },
+        {
+          "position": "back",
+          "width": 3461,
+          "height": 3955
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 18501,
+      "title": "Teal / M",
+      "options": {
+        "color": "Teal",
+        "size": "M"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 3839,
+          "height": 4387
+        },
+        {
+          "position": "back",
+          "width": 3839,
+          "height": 4387
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 18502,
+      "title": "Teal / L",
+      "options": {
+        "color": "Teal",
+        "size": "L"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "back",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 18503,
+      "title": "Teal / XL",
+      "options": {
+        "color": "Teal",
+        "size": "XL"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "back",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 18504,
+      "title": "Teal / 2XL",
+      "options": {
+        "color": "Teal",
+        "size": "2XL"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "back",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 18508,
+      "title": "Team Purple / S",
+      "options": {
+        "color": "Team Purple",
+        "size": "S"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 3461,
+          "height": 3955
+        },
+        {
+          "position": "back",
+          "width": 3461,
+          "height": 3955
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 18509,
+      "title": "Team Purple / M",
+      "options": {
+        "color": "Team Purple",
+        "size": "M"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 3839,
+          "height": 4387
+        },
+        {
+          "position": "back",
+          "width": 3839,
+          "height": 4387
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 18510,
+      "title": "Team Purple / L",
+      "options": {
+        "color": "Team Purple",
+        "size": "L"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "back",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 18511,
+      "title": "Team Purple / XL",
+      "options": {
+        "color": "Team Purple",
+        "size": "XL"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "back",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 18512,
+      "title": "Team Purple / 2XL",
+      "options": {
+        "color": "Team Purple",
+        "size": "2XL"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "back",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 18516,
+      "title": "True Royal / S",
+      "options": {
+        "color": "True Royal",
+        "size": "S"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 3461,
+          "height": 3955
+        },
+        {
+          "position": "back",
+          "width": 3461,
+          "height": 3955
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 18517,
+      "title": "True Royal / M",
+      "options": {
+        "color": "True Royal",
+        "size": "M"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 3839,
+          "height": 4387
+        },
+        {
+          "position": "back",
+          "width": 3839,
+          "height": 4387
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 18518,
+      "title": "True Royal / L",
+      "options": {
+        "color": "True Royal",
+        "size": "L"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "back",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 18519,
+      "title": "True Royal / XL",
+      "options": {
+        "color": "True Royal",
+        "size": "XL"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "back",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 18520,
+      "title": "True Royal / 2XL",
+      "options": {
+        "color": "True Royal",
+        "size": "2XL"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "back",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 18521,
+      "title": "True Royal / 3XL",
+      "options": {
+        "color": "True Royal",
+        "size": "3XL"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "back",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 18539,
+      "title": "White / XS",
+      "options": {
+        "color": "White",
+        "size": "XS"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 3213,
+          "height": 3672
+        },
+        {
+          "position": "back",
+          "width": 3213,
+          "height": 3672
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 18540,
+      "title": "White / S",
+      "options": {
+        "color": "White",
+        "size": "S"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 3461,
+          "height": 3955
+        },
+        {
+          "position": "back",
+          "width": 3461,
+          "height": 3955
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 18541,
+      "title": "White / M",
+      "options": {
+        "color": "White",
+        "size": "M"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 3839,
+          "height": 4387
+        },
+        {
+          "position": "back",
+          "width": 3839,
+          "height": 4387
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 18542,
+      "title": "White / L",
+      "options": {
+        "color": "White",
+        "size": "L"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "back",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 18543,
+      "title": "White / XL",
+      "options": {
+        "color": "White",
+        "size": "XL"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "back",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 18544,
+      "title": "White / 2XL",
+      "options": {
+        "color": "White",
+        "size": "2XL"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "back",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 18545,
+      "title": "White / 3XL",
+      "options": {
+        "color": "White",
+        "size": "3XL"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "back",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 18547,
+      "title": "Yellow / XS",
+      "options": {
+        "color": "Yellow",
+        "size": "XS"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 3213,
+          "height": 3672
+        },
+        {
+          "position": "back",
+          "width": 3213,
+          "height": 3672
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 18548,
+      "title": "Yellow / S",
+      "options": {
+        "color": "Yellow",
+        "size": "S"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 3461,
+          "height": 3955
+        },
+        {
+          "position": "back",
+          "width": 3461,
+          "height": 3955
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 18549,
+      "title": "Yellow / M",
+      "options": {
+        "color": "Yellow",
+        "size": "M"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 3839,
+          "height": 4387
+        },
+        {
+          "position": "back",
+          "width": 3839,
+          "height": 4387
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 18550,
+      "title": "Yellow / L",
+      "options": {
+        "color": "Yellow",
+        "size": "L"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "back",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 18551,
+      "title": "Yellow / XL",
+      "options": {
+        "color": "Yellow",
+        "size": "XL"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "back",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 18552,
+      "title": "Yellow / 2XL",
+      "options": {
+        "color": "Yellow",
+        "size": "2XL"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "back",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 38656,
+      "title": "Heather Peach / S",
+      "options": {
+        "color": "Heather Peach",
+        "size": "S"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 3461,
+          "height": 3955
+        },
+        {
+          "position": "back",
+          "width": 3461,
+          "height": 3955
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 38659,
+      "title": "Heather Peach / M",
+      "options": {
+        "color": "Heather Peach",
+        "size": "M"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 3839,
+          "height": 4387
+        },
+        {
+          "position": "back",
+          "width": 3839,
+          "height": 4387
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 38662,
+      "title": "Heather Peach / L",
+      "options": {
+        "color": "Heather Peach",
+        "size": "L"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "back",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 38665,
+      "title": "Heather Peach / XL",
+      "options": {
+        "color": "Heather Peach",
+        "size": "XL"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "back",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 38668,
+      "title": "Heather Peach / 2XL",
+      "options": {
+        "color": "Heather Peach",
+        "size": "2XL"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "back",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 38728,
+      "title": "Heather Clay / S",
+      "options": {
+        "color": "Heather Clay",
+        "size": "S"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 3461,
+          "height": 3955
+        },
+        {
+          "position": "back",
+          "width": 3461,
+          "height": 3955
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 38731,
+      "title": "Heather Clay / M",
+      "options": {
+        "color": "Heather Clay",
+        "size": "M"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 3839,
+          "height": 4387
+        },
+        {
+          "position": "back",
+          "width": 3839,
+          "height": 4387
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 38734,
+      "title": "Heather Clay / L",
+      "options": {
+        "color": "Heather Clay",
+        "size": "L"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "back",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 38737,
+      "title": "Heather Clay / XL",
+      "options": {
+        "color": "Heather Clay",
+        "size": "XL"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "back",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 38740,
+      "title": "Heather Clay / 2XL",
+      "options": {
+        "color": "Heather Clay",
+        "size": "2XL"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "back",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 38767,
+      "title": "Heather Ice Blue / M",
+      "options": {
+        "color": "Heather Ice Blue",
+        "size": "M"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 3839,
+          "height": 4387
+        },
+        {
+          "position": "back",
+          "width": 3839,
+          "height": 4387
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 38773,
+      "title": "Heather Ice Blue / XL",
+      "options": {
+        "color": "Heather Ice Blue",
+        "size": "XL"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "back",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 38776,
+      "title": "Heather Ice Blue / 2XL",
+      "options": {
+        "color": "Heather Ice Blue",
+        "size": "2XL"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "back",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 38782,
+      "title": "Black Heather / S",
+      "options": {
+        "color": "Black Heather",
+        "size": "S"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 3461,
+          "height": 3955
+        },
+        {
+          "position": "back",
+          "width": 3461,
+          "height": 3955
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 38785,
+      "title": "Black Heather / M",
+      "options": {
+        "color": "Black Heather",
+        "size": "M"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 3839,
+          "height": 4387
+        },
+        {
+          "position": "back",
+          "width": 3839,
+          "height": 4387
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 38788,
+      "title": "Black Heather / L",
+      "options": {
+        "color": "Black Heather",
+        "size": "L"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "back",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 38791,
+      "title": "Black Heather / XL",
+      "options": {
+        "color": "Black Heather",
+        "size": "XL"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "back",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 38794,
+      "title": "Black Heather / 2XL",
+      "options": {
+        "color": "Black Heather",
+        "size": "2XL"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "back",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 38833,
+      "title": "Heather Clay / XS",
+      "options": {
+        "color": "Heather Clay",
+        "size": "XS"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 3213,
+          "height": 3672
+        },
+        {
+          "position": "back",
+          "width": 3213,
+          "height": 3672
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 38842,
+      "title": "Heather Peach / XS",
+      "options": {
+        "color": "Heather Peach",
+        "size": "XS"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 3213,
+          "height": 3672
+        },
+        {
+          "position": "back",
+          "width": 3213,
+          "height": 3672
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 39553,
+      "title": "Heather Olive / XS",
+      "options": {
+        "color": "Heather Olive",
+        "size": "XS"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 3213,
+          "height": 3672
+        },
+        {
+          "position": "back",
+          "width": 3213,
+          "height": 3672
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 39556,
+      "title": "Heather Olive / S",
+      "options": {
+        "color": "Heather Olive",
+        "size": "S"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 3461,
+          "height": 3955
+        },
+        {
+          "position": "back",
+          "width": 3461,
+          "height": 3955
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 39559,
+      "title": "Heather Olive / M",
+      "options": {
+        "color": "Heather Olive",
+        "size": "M"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 3839,
+          "height": 4387
+        },
+        {
+          "position": "back",
+          "width": 3839,
+          "height": 4387
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 39562,
+      "title": "Heather Olive / L",
+      "options": {
+        "color": "Heather Olive",
+        "size": "L"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "back",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 39565,
+      "title": "Heather Olive / XL",
+      "options": {
+        "color": "Heather Olive",
+        "size": "XL"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "back",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 39568,
+      "title": "Heather Olive / 2XL",
+      "options": {
+        "color": "Heather Olive",
+        "size": "2XL"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "back",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 39577,
+      "title": "Brown / S",
+      "options": {
+        "color": "Brown",
+        "size": "S"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 3461,
+          "height": 3955
+        },
+        {
+          "position": "back",
+          "width": 3461,
+          "height": 3955
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 39580,
+      "title": "Brown / M",
+      "options": {
+        "color": "Brown",
+        "size": "M"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 3839,
+          "height": 4387
+        },
+        {
+          "position": "back",
+          "width": 3839,
+          "height": 4387
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 39583,
+      "title": "Brown / L",
+      "options": {
+        "color": "Brown",
+        "size": "L"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "back",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 39586,
+      "title": "Brown / XL",
+      "options": {
+        "color": "Brown",
+        "size": "XL"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "back",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 39589,
+      "title": "Brown / 2XL",
+      "options": {
+        "color": "Brown",
+        "size": "2XL"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "back",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 61820,
+      "title": "Heather Mauve / XS",
+      "options": {
+        "color": "Heather Mauve",
+        "size": "XS"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 3213,
+          "height": 3672
+        },
+        {
+          "position": "back",
+          "width": 3213,
+          "height": 3672
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 61822,
+      "title": "Heather Mauve / M",
+      "options": {
+        "color": "Heather Mauve",
+        "size": "M"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 3839,
+          "height": 4387
+        },
+        {
+          "position": "back",
+          "width": 3839,
+          "height": 4387
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 61823,
+      "title": "Heather Mauve / L",
+      "options": {
+        "color": "Heather Mauve",
+        "size": "L"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "back",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 61824,
+      "title": "Heather Mauve / XL",
+      "options": {
+        "color": "Heather Mauve",
+        "size": "XL"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "back",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 61825,
+      "title": "Heather Mauve / 2XL",
+      "options": {
+        "color": "Heather Mauve",
+        "size": "2XL"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "back",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 64317,
+      "title": "Military Green / S",
+      "options": {
+        "color": "Military Green",
+        "size": "S"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 3461,
+          "height": 3955
+        },
+        {
+          "position": "back",
+          "width": 3461,
+          "height": 3955
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 64318,
+      "title": "Military Green / M",
+      "options": {
+        "color": "Military Green",
+        "size": "M"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 3839,
+          "height": 4387
+        },
+        {
+          "position": "back",
+          "width": 3839,
+          "height": 4387
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 64319,
+      "title": "Military Green / L",
+      "options": {
+        "color": "Military Green",
+        "size": "L"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "back",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 64320,
+      "title": "Military Green / XL",
+      "options": {
+        "color": "Military Green",
+        "size": "XL"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "back",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 64321,
+      "title": "Military Green / 2XL",
+      "options": {
+        "color": "Military Green",
+        "size": "2XL"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "back",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 66482,
+      "title": "Mustard / XS",
+      "options": {
+        "color": "Mustard",
+        "size": "XS"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 3213,
+          "height": 3672
+        },
+        {
+          "position": "back",
+          "width": 3213,
+          "height": 3672
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 66483,
+      "title": "Mustard / S",
+      "options": {
+        "color": "Mustard",
+        "size": "S"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 3461,
+          "height": 3955
+        },
+        {
+          "position": "back",
+          "width": 3461,
+          "height": 3955
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 66484,
+      "title": "Mustard / M",
+      "options": {
+        "color": "Mustard",
+        "size": "M"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 3839,
+          "height": 4387
+        },
+        {
+          "position": "back",
+          "width": 3839,
+          "height": 4387
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 66485,
+      "title": "Mustard / L",
+      "options": {
+        "color": "Mustard",
+        "size": "L"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "back",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 66486,
+      "title": "Mustard / XL",
+      "options": {
+        "color": "Mustard",
+        "size": "XL"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "back",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 66487,
+      "title": "Mustard / 2XL",
+      "options": {
+        "color": "Mustard",
+        "size": "2XL"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "back",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 80472,
+      "title": "Autumn / XS",
+      "options": {
+        "color": "Autumn",
+        "size": "XS"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 3213,
+          "height": 3672
+        },
+        {
+          "position": "back",
+          "width": 3213,
+          "height": 3672
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 80473,
+      "title": "Autumn / S",
+      "options": {
+        "color": "Autumn",
+        "size": "S"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 3461,
+          "height": 3955
+        },
+        {
+          "position": "back",
+          "width": 3461,
+          "height": 3955
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 80474,
+      "title": "Autumn / M",
+      "options": {
+        "color": "Autumn",
+        "size": "M"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 3839,
+          "height": 4387
+        },
+        {
+          "position": "back",
+          "width": 3839,
+          "height": 4387
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 80475,
+      "title": "Autumn / L",
+      "options": {
+        "color": "Autumn",
+        "size": "L"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "back",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 80476,
+      "title": "Autumn / XL",
+      "options": {
+        "color": "Autumn",
+        "size": "XL"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "back",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 80477,
+      "title": "Autumn / 2XL",
+      "options": {
+        "color": "Autumn",
+        "size": "2XL"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "back",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 80592,
+      "title": "Sand Dune / XS",
+      "options": {
+        "color": "Sand Dune",
+        "size": "XS"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 3213,
+          "height": 3672
+        },
+        {
+          "position": "back",
+          "width": 3213,
+          "height": 3672
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 80593,
+      "title": "Sand Dune / S",
+      "options": {
+        "color": "Sand Dune",
+        "size": "S"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 3461,
+          "height": 3955
+        },
+        {
+          "position": "back",
+          "width": 3461,
+          "height": 3955
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 80594,
+      "title": "Sand Dune / M",
+      "options": {
+        "color": "Sand Dune",
+        "size": "M"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 3839,
+          "height": 4387
+        },
+        {
+          "position": "back",
+          "width": 3839,
+          "height": 4387
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 80595,
+      "title": "Sand Dune / L",
+      "options": {
+        "color": "Sand Dune",
+        "size": "L"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "back",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 80596,
+      "title": "Sand Dune / XL",
+      "options": {
+        "color": "Sand Dune",
+        "size": "XL"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "back",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 80597,
+      "title": "Sand Dune / 2XL",
+      "options": {
+        "color": "Sand Dune",
+        "size": "2XL"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "back",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 102978,
+      "title": "Lavender Dust / XS",
+      "options": {
+        "color": "Lavender Dust",
+        "size": "XS"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 3213,
+          "height": 3672
+        },
+        {
+          "position": "back",
+          "width": 3213,
+          "height": 3672
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 102979,
+      "title": "Lavender Dust / S",
+      "options": {
+        "color": "Lavender Dust",
+        "size": "S"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 3461,
+          "height": 3955
+        },
+        {
+          "position": "back",
+          "width": 3461,
+          "height": 3955
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 102980,
+      "title": "Lavender Dust / M",
+      "options": {
+        "color": "Lavender Dust",
+        "size": "M"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 3839,
+          "height": 4387
+        },
+        {
+          "position": "back",
+          "width": 3839,
+          "height": 4387
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 102981,
+      "title": "Lavender Dust / L",
+      "options": {
+        "color": "Lavender Dust",
+        "size": "L"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "back",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 102982,
+      "title": "Lavender Dust / XL",
+      "options": {
+        "color": "Lavender Dust",
+        "size": "XL"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "back",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    },
+    {
+      "id": 102983,
+      "title": "Lavender Dust / 2XL",
+      "options": {
+        "color": "Lavender Dust",
+        "size": "2XL"
+      },
+      "placeholders": [
+        {
+          "position": "front",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "back",
+          "width": 4200,
+          "height": 4800
+        },
+        {
+          "position": "left_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "right_sleeve",
+          "width": 1181,
+          "height": 1181
+        },
+        {
+          "position": "neck",
+          "width": 750,
+          "height": 750
+        }
+      ],
+      "decoration_methods": [
+        "dtf",
+        "dtg"
+      ]
+    }
+  ]
+}
