@@ -6,7 +6,7 @@ import glob
 
 # ====== BEÁLLÍTÁSOK ======
 OUTPUT_DIR = "data"
-BATCH_SIZE = 10
+BATCH_SIZE = 500
 EU_COUNTRIES = ["DE","FR","ES","IT","PL","NL","BE","CZ","SE","NO"]
 
 os.makedirs(OUTPUT_DIR, exist_ok=True)

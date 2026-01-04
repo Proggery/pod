@@ -5,10 +5,11 @@ import pandas as pd
 import base64
 import json
 
-price = 1999
+price = 1299
 
 
-XLSX_PATH = "pod.xlsx"
+# XLSX_PATH = "pod.xlsx"
+XLSX_PATH = "test.xlsx"
 MAX_VARIANTS_PER_PRODUCT = 100  # Printify limit
 
 # Betöltjük a valós variánsokat

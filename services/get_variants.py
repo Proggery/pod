@@ -5,7 +5,7 @@ import json
 
 # a kívánt print provider
 blueprint_id = 6
-provider_id = 30
+provider_id = 26
 
 OUTPUT_FILE = f"data/blueprint_{blueprint_id}_provider_{provider_id}_variants.json"
 

@@ -8,8 +8,8 @@ MERGED_FILE = os.path.join(DATA_DIR, "all_blueprints_EU.json")
 with open(MERGED_FILE, "r", encoding="utf-8") as f:
     data = json.load(f)
 
-# 2. Szűrés: csak "OPT OnDemand" provider_title marad
-filtered_data = [item for item in data if item.get("provider_title") == "OPT OnDemand"]
+# 2. Szűrés: csak "Textildruck Europa" provider_title marad
+filtered_data = [item for item in data if item.get("provider_title") == "Textildruck Europa"]
 
 # 3. Mentés felülírva
 with open(MERGED_FILE, "w", encoding="utf-8") as f:
